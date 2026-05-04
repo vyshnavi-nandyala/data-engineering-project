@@ -1,0 +1,21 @@
+id,date,product,category,quantity,price,customer_id,region
+1,2024-01-05,Widget A,Electronics,2,29.99,C001,North
+2,2024-01-06,Gadget B,Electronics,1,49.99,C002,South
+3,2024-01-07,Widget A,Electronics,2,29.99,C001,North
+4,2024-01-08,Gizmo C,Home,3,15.00,C003,East
+5,2024-01-09,Widget A,Electronics,1,29.99,C004,West
+6,2024-01-10,Gadget B,Electronics,2,49.99,C002,South
+7,2024-01-11,Gizmo C,Home,1,15.00,C005,North
+8,2024-01-12,Donut D,Food,,3.50,C006,East
+9,2024-01-13,Widget A,Electronics,4,29.99,,West
+10,2024-01-14,Gadget B,Electronics,1,49.99,C007,South
+11,2024-01-15,Thingamajig E,Home,2,,C008,East
+12,2024-01-16,Widget A,Electronics,3,29.99,C009,North
+13,2024-01-17,Donut D,Food,5,3.50,C010,West
+14,2024-01-18,Gizmo C,Home,2,15.00,C003,East
+15,2024-01-19,Gadget B,Electronics,1,49.99,C011,South
+16,2024-01-10,Gadget B,Electronics,2,49.99,C002,South
+17,2024-01-11,Gizmo C,Home,1,15.00,C005,North
+18,2024-01-20,Widget A,Electronics,1,29.99,C012,West
+19,2024-01-21,Donut D,Food,3,3.50,C013,North
+20,2024-01-22,Thingamajig E,Home,4,22.00,C014,South
